@@ -78,7 +78,6 @@ mv /home/kali/Desktop/Tools/subfinder/subfinder /usr/local/bin/
 go install github.com/projectdiscovery/httpx/cmd/httpx@latest
 export PATH=$PATH:$(go env GOPATH)/bin
 sudo apt install golang -y
-pip install bloodyAD
 go install github.com/tomnomnom/httprobe@latest 
 export PATH=$PATH:/root/go/bin
 cd /home/kali/Desktop/Tools
@@ -90,7 +89,21 @@ cd /home/kali
 cd /home/kali
 wget -O /home/kali/kali.png https://raw.githubusercontent.com/Pris0nshell/FreshKaliChecklist/main/kali.png
 chown kali:kali /home/kali/kali.png
+# Install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
+# Add uv to PATH for the rest of this script (no shell restart needed)
+if [ -f "$HOME/.local/bin/env" ]; then
+    . "$HOME/.local/bin/env"
+else
+    export PATH="$HOME/.local/bin:$PATH"
+fi
+uv --version
 
+# Install bloodyAD fork (--force so re-running doesn't error)
+uv tool install --force git+https://github.com/Pris0nshell/bloodyAD.git
+
+# Put uv tools on PATH in future terminals
+uv tool update-shell
 # --- Set wallpaper on every monitor + workspace (root drops to kali's session) ---
 IMG="/home/kali/kali.png"
 KALI_UID="$(id -u kali)"
