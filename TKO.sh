@@ -24,6 +24,9 @@ chmod +x /usr/local/bin/kerbrute
 git clone https://github.com/Pris0nshell/PEASS.git
 git clone https://github.com/Pris0nshell/PetitPotam.git
 git clone https://github.com/Pris0nshell/GodPotato.git
+cd GodPotato
+wget https://github.com/BeichenDream/GodPotato/releases/download/V1.20/GodPotato-NET4.exe
+cd ..
 git clone https://github.com/Pris0nshell/WordlistGenerator.git
 git clone https://github.com/danielmiessler/SecLists.git
 mv /home/kali/Desktop/Tools/SecLists /usr/share/wordlists
