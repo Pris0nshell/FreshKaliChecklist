@@ -46,6 +46,7 @@ rm -rf LICENSE
 cd ..
 wget https://github.com/r3motecontrol/Ghostpack-CompiledBinaries/raw/refs/heads/master/Rubeus.exe
 wget https://github.com/ParrotSec/mimikatz/blob/master/x64/mimikatz.exe
+wget https://github.com/itm4n/PrintSpoofer/releases/download/v1.0/PrintSpoofer64.exe
 wget https://raw.githubusercontent.com/ivan-sincek/php-reverse-shell/refs/heads/master/src/reverse/php_reverse_shell.php
 cd /home/kali/Desktop/Tools/BloodHound-linux-x64/
 timeout 3 ./BloodHound --no-sandbox
