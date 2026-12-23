@@ -37,6 +37,7 @@ git clone https://github.com/dirkjanm/mitm6.git
 git clone https://github.com/Pris0nshell/PowerSploit.git
 git clone https://github.com/Pris0nshell/Inveigh.git
 wget https://github.com/int0x33/nc.exe/raw/refs/heads/master/nc64.exe
+git clone https://github.com/Pris0nshell/SQLAuthBypass.git
 git clone https://github.com/Pris0nshell/Ligolo.git
 cd Ligolo
 tar -xvf ligolo-ng_proxy_0.8.3_linux_amd64.tar.gz
